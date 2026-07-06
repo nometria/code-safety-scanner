@@ -1,0 +1,32 @@
+{
+  "name": "code-safety-scanner",
+  "version": "0.1.0",
+  "description": "Scan code for destructive, exfiltration, and credential-leak patterns — a zero-setup safety linter.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "code-safety-scanner": "cli.js"
+  },
+  "repository": "github:nometria/code-safety-scanner",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "sast",
+    "scanner",
+    "ci",
+    "gitleaks-alternative"
+  ],
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
